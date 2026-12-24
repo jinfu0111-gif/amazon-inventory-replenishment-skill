@@ -1,0 +1,28 @@
+# Secrets and local configuration (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Real business data, snapshots, and generated private outputs
+data/
+output/
+outputs/
+*.local.csv
+*.local.json
+*.local.tsv
+*.local.xlsx
+inventory_planning_*.tsv
+replenishment_2*.csv
+replenishment_2*.html
+replenishment_latest.csv
+replenishment_latest.html
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

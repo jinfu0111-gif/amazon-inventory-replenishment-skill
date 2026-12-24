@@ -1,0 +1,4 @@
+match_type,match_value,seller_sku,supply_name,supply_color,notes
+fnsku,X00DEMO001,DEMO-LAMP-01-BLK,露营灯 CL-100,黑色,Map dispatch sheet code to seller SKU and optional domestic supply line
+asin,B00DEMO002,DEMO-MUG-02-WHT,保温杯 TM-200,白色,Example ASIN mapping
+sku,OLD-CODE-TP300,DEMO-POUCH-03-GRY,数码收纳包 TP-300,灰色,Legacy factory code alias

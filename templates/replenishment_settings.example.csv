@@ -1,0 +1,6 @@
+seller_sku,lead_time_days,target_cover_days,safety_stock_days,service_level,min_order_qty,case_pack,overstock_days,recent_shipment_grace_days,notes
+*,45,60,7,0.95,1,1,180,21,Default settings; add SKU-specific rows below to override
+DEMO-LAMP-01-BLK,40,60,10,0.95,50,10,150,21,Hero SKU with case pack of 10 and MOQ 50
+DEMO-LAMP-01-OLV,40,60,10,0.95,50,10,150,21,Color variant example
+DEMO-MUG-02-WHT,55,70,7,0.95,100,20,180,28,Longer ocean freight lead time
+DEMO-ACC-05-BLK,30,45,7,0.90,50,25,180,14,Fast-moving accessory with smaller lead time
